@@ -5,9 +5,6 @@
 
 android_library {
     name: "org.lineageos.settings.resources",
-    defaults: [
-        "SettingsLibDefaults",
-    ],
 
     resource_dirs: ["res"],
 
